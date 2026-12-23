@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>كل سنة وانتي طيبة يا نور</title>
+<meta name="description" content="صفحة هدية عيد ميلاد: صور وذكريات ورسالة ولحن.">
+<meta name="theme-color" content="#f7c9b0">
+<meta property="og:title" content="كل سنة وانتي طيبة يا نور">
+<meta property="og:description" content="صور وذكريات ورسالة ولحن — هدية عيد ميلاد.">
+<meta property="og:image" content="photos/hero.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23d9483b' d='M12 21s-7.5-4.7-9.4-9A5.6 5.6 0 0 1 12 6.2 5.6 5.6 0 0 1 21.4 12C19.5 16.3 12 21 12 21z'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/tajawal-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-locked">
+
+<div class="demo-badge" title="نموذج تجريبي">نموذج تجريبي</div>
+
+<!-- ============ شاشة كلمة السر ============ -->
+<section class="gate" id="gate">
+  <div class="gate-bg" aria-hidden="true"></div>
+  <div class="hearts" id="gate-hearts" aria-hidden="true"></div>
+  <div class="gate-card">
+    <div class="gate-seal" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#a8312a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M3 7.2l9 6 9-6"/></svg></div>
+    <h1 class="gate-title">في حاجة مستنياك</h1>
+    <p class="gate-sub">اكتب كلمة السر اللي بعتهالك عشان تفتح الهدية</p>
+    <form id="gate-form" class="gate-form" autocomplete="off">
+      <label class="sr-only" for="pw">كلمة السر</label>
+      <input id="pw" class="gate-input" type="password" inputmode="numeric" placeholder="كلمة السر" autocomplete="off" enterkeyhint="go">
+      <button class="gate-btn" type="submit">افتح الهدية</button>
+    </form>
+    <p class="gate-error" id="gate-error" role="alert" aria-live="polite"></p>
+    <p class="gate-hint">كلمة السر للتجربة: <strong>1234</strong></p>
+  </div>
+</section>
+
+<!-- ============ الموقع ============ -->
+<main id="site" hidden>
+
+  <header class="hero">
+    <div class="hero-photo" aria-hidden="true"></div>
+    <div class="hearts hero-hearts" id="hero-hearts" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="eyebrow">هدية عيد ميلاد</p>
+      <h1 class="hero-title">كل سنة وانتي طيبة<br><span>يا نور</span></h1>
+      <p class="hero-sub">الصور، الحكايات، واللحن اللي بيشبهنا — كلهم هنا في صفحة واحدة.</p>
+
+      <div class="countdown" id="countdown" aria-label="العد التنازلي لعيد الميلاد">
+        <div class="cd-box"><span class="cd-num" id="cd-d">—</span><span class="cd-lbl">يوم</span></div>
+        <div class="cd-box"><span class="cd-num" id="cd-h">—</span><span class="cd-lbl">ساعة</span></div>
+        <div class="cd-box"><span class="cd-num" id="cd-m">—</span><span class="cd-lbl">دقيقة</span></div>
+        <div class="cd-box"><span class="cd-num" id="cd-s">—</span><span class="cd-lbl">ثانية</span></div>
+      </div>
+      <p class="cd-caption">فاضل شوية على <strong>٢٢ فبراير</strong></p>
+    </div>
+    <a class="scroll-cue" href="#letter" aria-label="انزل للرسالة"><span></span></a>
+  </header>
+
+  <section class="section letter-section" id="letter">
+    <div class="letter reveal">
+      <div class="letter-head">
+        <span class="letter-seal" aria-hidden="true">ن</span>
+        <h2>رسالة صغيرة</h2>
+      </div>
+      <div class="letter-body">
+        <p>نور،</p>
+        <p>سنة كاملة عدّت وإنتي بتخلّي كل حاجة حواليّا أحلى. من أول قعدة، لحد آخر ضحكة النهاردة، كل تفصيلة صغيرة فيهم بتفضل معايا.</p>
+        <p>عملتلك الصفحة دي عشان تفتكريها معايا كل مرة تفتحيها: الصور، الحكايات، واللحن اللي بقى بيشبهنا.</p>
+        <p>كل سنة وانتي طيبة، وعقبال سنين كتير نعدّها مع بعض.</p>
+      </div>
+      <p class="letter-sign">— يوسف</p>
+    </div>
+  </section>
+
+  <section class="section gallery-section">
+    <div class="section-head reveal">
+      <h2>صور من الذكريات</h2>
+      <p>أربع لحظات من سنة كاملة.</p>
+    </div>
+    <div class="gallery">
+      <figure class="polaroid reveal">
+        <img src="photos/p1.jpg" alt="قعدة على البحر وقت الغروب" loading="lazy">
+        <figcaption>أول قعدة ☕</figcaption>
+      </figure>
+      <figure class="polaroid reveal">
+        <img src="photos/p2.jpg" alt="شخص واقف في حقل وقت الغروب" loading="lazy">
+        <figcaption>غروب السخنة</figcaption>
+      </figure>
+      <figure class="polaroid reveal">
+        <img src="photos/p3.jpg" alt="كوب قهوة ساخن" loading="lazy">
+        <figcaption>قهوتنا الصبح</figcaption>
+      </figure>
+      <figure class="polaroid reveal">
+        <img src="photos/p4.jpg" alt="زهور حمراء" loading="lazy">
+        <figcaption>الورد اللي مابيعرفش يذبل</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section memories-section">
+    <div class="section-head reveal">
+      <h2>محطات في السنة</h2>
+      <p>كل واحدة فيهم ليها حكاية.</p>
+    </div>
+    <ol class="memories">
+      <li class="memory reveal">
+        <span class="memory-date">١٢ مارس</span>
+        <div>
+          <h3>أول قعدة</h3>
+          <p>قهوة على البحر وقعدة ماكانش فيها وقت.</p>
+        </div>
+      </li>
+      <li class="memory reveal">
+        <span class="memory-date">٥ أغسطس</span>
+        <div>
+          <h3>رحلة السخنة</h3>
+          <p>الشمس غربت وإحنا لسه بنضحك على أحلى حاجة ماحصلتش.</p>
+        </div>
+      </li>
+      <li class="memory reveal">
+        <span class="memory-date">٢٢ فبراير</span>
+        <div>
+          <h3>عيد ميلادك اللي فات</h3>
+          <p>الكيكة مامسكتش شكل، بس الضحك كان أحلى.</p>
+        </div>
+      </li>
+      <li class="memory reveal">
+        <span class="memory-date">النهاردة</span>
+        <div>
+          <h3>السنة الجديدة</h3>
+          <p>لسه فاضل نكتبها مع بعض.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section player-section">
+    <div class="player reveal">
+      <div class="player-art" aria-hidden="true">
+        <img src="photos/p5.jpg" alt="">
+        <span class="player-note" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M9 18a3 3 0 1 1-2-2.8V6l11-2v9.2a3 3 0 1 1-2-2.8V6.6l-7 1.3z"/></svg></span>
+      </div>
+      <div class="player-body">
+        <p class="player-eyebrow">اللحن بتاعنا</p>
+        <h2 class="player-title">لحنّا الأول</h2>
+        <p class="player-meta">لحن هادي — شغّله واقرا الرسالة تاني</p>
+
+        <div class="player-controls">
+          <button class="play-btn" id="play" type="button" aria-label="تشغيل اللحن">
+            <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+          </button>
+          <div class="player-track">
+            <div class="bar" id="bar" role="slider" tabindex="0" aria-label="شريط التقدم" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <div class="bar-fill" id="bar-fill"></div>
+            </div>
+            <div class="player-times"><span id="t-cur">0:00</span><span id="t-dur">0:00</span></div>
+          </div>
+        </div>
+        <audio id="audio" src="song.mp3" preload="metadata" loop></audio>
+      </div>
+    </div>
+  </section>
+
+  <section class="section closing-section">
+    <div class="closing reveal">
+      <p class="closing-line">كل سنة وانتي طيبة يا نور</p>
+      <p class="closing-heart" aria-hidden="true"><svg viewBox="0 0 24 24" width="34" height="34" fill="#d9483b"><path d="M12 21s-7.5-4.7-9.4-9A5.6 5.6 0 0 1 12 6.2 5.6 5.6 0 0 1 21.4 12C19.5 16.3 12 21 12 21z"/></svg></p>
+      <p class="closing-from">من يوسف</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p class="demo-note">نموذج تجريبي — الأسماء والصور للعرض فقط</p>
+    <!-- credit: امسح السطر اللي تحت لو مش عايز الاسم يظهر -->
+    <p class="credit">Made by Mohamed Abdelbaky</p>
+  </footer>
+</main>
+
+<canvas id="confetti" aria-hidden="true"></canvas>
+<script src="app.js"></script>
+</body>
+</html>
